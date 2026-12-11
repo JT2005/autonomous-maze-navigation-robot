@@ -2,6 +2,10 @@
 
 An autonomous line-following and maze-solving robot implemented in HCS12 assembly for the MC9S12C32 microcontroller. Developed for COE538 Microprocessor Systems at Toronto Metropolitan University.
 
+## Video Demo
+
+[![Autonomous Maze Naviagtion Robot demo](https://img.youtube.com/vi/SJ4Bfluk3Pk/hqdefault.jpg)](https://www.youtube.com/shorts/SJ4Bfluk3Pk)
+
 ## Overview
 
 The robot follows a taped guide line, detects L- and T-junctions, selects branches without a preloaded maze solution, and recovers from dead ends. Once the forward destination is reached, a rear-bumper press triggers the return journey using intersection information recorded during exploration.
